@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<link rel="stylesheet" href="style.css" />
+	<title>Me, Myself and I</title>
+</head>
+<body>
+
+	<div class="main-container">
+
+		<header class="profile-header">
+			<h1>ABOUT ME, KENNETH!</h1>
+		</header>
+
+		<main class="profile-content">
+
+			<section class="card intro-section">
+				<p>I am Kenneth Gooc, 19 years of living, from the best mountain of Upper Dicayas, DPLG City, striving for the best and living life to the fullest.</p>
+				<p>I am a kind and talented man who's willing to risk everything with purpose.</p>
+				<p>Studying IT has been fun and confusing, but it has been a great journey and a challenge for someone who is not very good with computers, devices, and gadgets.</p>
+
+				<div class="profile-photo-wrapper">
+					<h3>Here's a photo of mine</h3>
+					<img src="myphoto.jpg.jpg" alt="Kenneth's Photo" class="profile-img" />
+				</div>
+			</section>
+
+			<section class="card hobbies-section">
+				<h2>Hobbies</h2>
+				<ul class="hobbies-list">
+					<li>Volleyball</li>
+					<li>Playing online games</li>
+					<li>Singing</li>
+					<li>Playing instruments</li>
+				</ul>
+			</section>
+
+			<section class="card motivation-section">
+				<p>A person who has always been with me through ups and downs and someone special to me.</p>
+				<button onclick="showImage()" class="btn-reveal">See something gorgeous</button>
+
+				<div class="image-reveal-container">
+					<img id="gfImage" src="myGf.jpg" alt="Something like a Goddess" style="display:none;" />
+				</div>
+			</section>
+
+			<section class="card goals-section">
+				<h2>Looking forward to learn more...</h2>
+				<p>I want to learn more about programming and understand how logic works, especially how problems are broken down into clear steps and solutions are built using code. I want to improve my ability to think critically, analyze situations, and apply logical reasoning when creating programs. My goal is to become more confident in writing code, solving errors, and understanding how different programming concepts connect to each other.</p>
+
+				<h2>Future Goals</h2>
+				<p>A goal is to become successful, to improve my skills in programming, and to gain a deeper understanding of logic. I want to develop strong problem-solving abilities and become more confident in writing and analyzing code.</p>
+			</section>
+
+			<section class="card technique-section">
+				<h2>Tools in Progress...</h2>
+				<p>In making this website successful, I am using GitHub and Visual Studio Code, alongside my AI collaboration squad, Gemini and ChatGPT.</p>
+				<p>Special thanks to our instructor, Sir Vince Recentes, for teaching us new things, guiding us in making websites, and letting us explore what it truly means to be in IT.</p>
+			</section>
+
+			<section class="card socials-section">
+				<h2>My Social Media Platforms</h2>
+				<ul class="social-links">
+					<li><a href="https://www.facebook.com/" target="_blank">Facebook</a></li>
+					<li><a href="https://www.instagram.com/kin_nit_/" target="_blank">Instagram</a></li>
+					<li><a href="https://github.com/" target="_blank">GitHub</a></li>
+				</ul>
+			</section>
+
+		</main>
+	</div>
+
+	<script>
+		function showImage() {
+			var img = document.getElementById("gfImage");
+
+			if (img.style.display === "none" || img.style.display === "") {
+				img.style.display = "block";
+			} else {
+				img.style.display = "none";
+			}
+		}
+	</script>
+</body>
+</html>
